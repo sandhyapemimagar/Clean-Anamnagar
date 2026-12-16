@@ -1,0 +1,169 @@
+[
+  {
+    "id": 1,
+    "area": "Anamnagar",
+    "personType": "Resident",
+    "wasteType": "Biodegradable",
+    "collectionDays": ["Sunday", "Wednesday"],
+    "collectionTime": "7:00 AM",
+    "monthlyFee": 200,
+    "wasteSeparation": "Yes",
+    "satisfaction": "Yes"
+  },
+  {
+    "id": 2,
+    "area": "Anamnagar",
+    "personType": "Resident",
+    "wasteType": "Non-biodegradable",
+    "collectionDays": ["Sunday", "Wednesday"],
+    "collectionTime": "9:00 AM",
+    "monthlyFee": 200,
+    "wasteSeparation": "No",
+    "satisfaction": "Yes"
+  },
+  {
+    "id": 3,
+    "area": "Anamnagar",
+    "personType": "Shopkeeper",
+    "wasteType": "Mixed",
+    "collectionDays": ["Monday", "Friday"],
+    "collectionTime": "4:00 PM",
+    "monthlyFee": 200,
+    "wasteSeparation": "No",
+    "satisfaction": "Yes"
+  },
+  {
+    "id": 4,
+    "area": "Ghattekulo",
+    "personType": "Resident",
+    "wasteType": "Mixed",
+    "collectionDays": ["Monday", "Friday"],
+    "collectionTime": "2:00 PM",
+    "monthlyFee": 200,
+    "wasteSeparation": "No",
+    "satisfaction": "Yes"
+  },
+  {
+    "id": 5,
+    "area": "Ghattekulo",
+    "personType": "Shopkeeper",
+    "wasteType": "Plastic/Paper",
+    "collectionDays": ["Monday", "Thursday"],
+    "collectionTime": "2:00 PM",
+    "monthlyFee": 180,
+    "wasteSeparation": "No",
+    "satisfaction": "No"
+  },
+  {
+    "id": 6,
+    "area": "Dillibazar",
+    "personType": "Shopkeeper",
+    "wasteType": "Plastic/Paper",
+    "collectionDays": ["Tuesday", "Saturday"],
+    "collectionTime": "3:00 PM",
+    "monthlyFee": 180,
+    "wasteSeparation": "No",
+    "satisfaction": "No"
+  },
+  {
+    "id": 7,
+    "area": "Dillibazar",
+    "personType": "Shopkeeper",
+    "wasteType": "Plastic/Paper",
+    "collectionDays": ["Tuesday", "Friday"],
+    "collectionTime": "2:00 PM",
+    "monthlyFee": 200,
+    "wasteSeparation": "No",
+    "satisfaction": "Yes"
+  },
+  {
+    "id": 8,
+    "area": "Bagbazar",
+    "personType": "Resident",
+    "wasteType": "Mixed",
+    "collectionDays": ["Monday", "Wednesday"],
+    "collectionTime": "2:30 PM",
+    "monthlyFee": 200,
+    "wasteSeparation": "No",
+    "satisfaction": "Yes"
+  },
+  {
+    "id": 9,
+    "area": "Bagbazar",
+    "personType": "Shopkeeper",
+    "wasteType": "Biodegradable",
+    "collectionDays": ["Tuesday", "Friday"],
+    "collectionTime": "5:00 PM",
+    "monthlyFee": 250,
+    "wasteSeparation": "No",
+    "satisfaction": "Yes"
+  },
+  {
+    "id": 10,
+    "area": "Maitidevi",
+    "personType": "Shopkeeper",
+    "wasteType": "Biodegradable",
+    "collectionDays": ["Tuesday", "Friday"],
+    "collectionTime": "8:00 PM",
+    "monthlyFee": 250,
+    "wasteSeparation": "Yes",
+    "satisfaction": "No"
+  },
+  {
+    "id": 11,
+    "area": "Maitidevi",
+    "personType": "Shopkeeper",
+    "wasteType": "Non-biodegradable",
+    "collectionDays": ["Monday", "Saturday"],
+    "collectionTime": "9:00 AM",
+    "monthlyFee": 200,
+    "wasteSeparation": "Yes",
+    "satisfaction": "Yes"
+  },
+  {
+    "id": 12,
+    "area": "Bijuli Bazar",
+    "personType": "Hostel",
+    "wasteType": "Mixed",
+    "collectionDays": ["Sunday", "Thursday"],
+    "collectionTime": "9:50 AM",
+    "monthlyFee": 300,
+    "wasteSeparation": "Yes",
+    "satisfaction": "Yes"
+  },
+  {
+    "id": 13,
+    "area": "Bijuli Bazar",
+    "personType": "Shopkeeper",
+    "wasteType": "Non-biodegradable",
+    "collectionDays": ["Sunday", "Thursday"],
+    "collectionTime": "9:00 AM",
+    "monthlyFee": 250,
+    "wasteSeparation": "No",
+    "satisfaction": "Yes"
+  },
+  {
+    "id": 14,
+    "area": "Ratopul",
+    "personType": "Cafe",
+    "wasteType": "Mixed",
+    "collectionDays": ["Monday", "Tuesday"],
+    "collectionTime": "4:00 PM",
+    "monthlyFee": 200,
+    "wasteSeparation": "Yes",
+    "satisfaction": "Yes"
+  },
+  {
+    "id": 15,
+    "area": "Ratopul",
+    "personType": "Shopkeeper",
+    "wasteType": "Non-biodegradable",
+    "collectionDays": ["Tuesday", "Friday"],
+    "collectionTime": "9:50 PM",
+    "monthlyFee": 300,
+    "wasteSeparation": "Yes",
+    "satisfaction": "Yes"
+  }
+]
+
+

@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clean Anamnagar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Clean Anamnagar</h1>
+        <p>Building a Cleaner and Sustainable Community</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#waste">Waste Management</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home">
+        <h2>Welcome to Clean Anamnagar</h2>
+        <p>Let's work together to make Anamnagar clean, green and sustainable.</p>
+    </section>
+
+    <section id="about">
+    <h2>About Our Project</h2>
+
+    <p>
+        Clean Anamnagar is a local initiative that supports
+        Sustainable Development Goal 11 (SDG 11).
+        It aims to promote proper waste management,
+        waste separation and a cleaner community.
+    </p>
+
+    <h3>Local Waste Management Problem</h3>
+
+    <p>
+        Improper waste disposal can create pollution,
+        affect public health and make urban areas less sustainable.
+        This website provides information about local waste
+        collection services in Anamnagar.
+    </p>
+</section>
+
+    <section id="waste">
+        <h2>Waste Management</h2>
+
+        <h2>Waste Collection Records</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search by area..."
+        >
+    <select id="wasteFilter">
+    <option value="all">All Waste Types</option>
+    <option value="Biodegradable">Biodegradable</option>
+    <option value="Non-biodegradable">Non-biodegradable</option>
+    <option value="Mixed">Mixed</option>
+    <option value="Plastic/Paper">Plastic/Paper</option>
+</select>
+
+<label for="sortFee">Sort by Monthly Fee:</label>
+
+<select id="sortFee">
+    <option value="default">Default</option>
+    <option value="low">Low to High</option>
+    <option value="high">High to Low</option>
+</select>
+
+<div id="summary">
+    <h3>Collection Summary</h3>
+    <p>Total Records: <span id="totalRecords">0</span></p>
+    <p>Average Monthly Fee: Rs. <span id="averageFee">0</span></p>
+    <p>Total Areas: <span id="totalAreas">0</span></p>
+</div>
+
+<div id="recordsContainer"></div>
+
+<h2>Report a New Place / Update</h2>
+
+<form id="reportForm">
+
+    <label for="area">Area:</label>
+    <input type="text" id="area" required>
+
+    <label for="personType">Person Type:</label>
+    <select id="personType" required>
+        <option value="">Select Person Type</option>
+        <option value="Resident">Resident</option>
+        <option value="Business">Business</option>
+    </select>
+
+    <label for="newWasteType">Waste Type:</label>
+    <select id="newWasteType" required>
+        <option value="">Select Waste Type</option>
+        <option value="Biodegradable">Biodegradable</option>
+        <option value="Non-biodegradable">Non-biodegradable</option>
+        <option value="Mixed">Mixed</option>
+        <option value="Plastic/Paper">Plastic/Paper</option>
+    </select>
+
+    <label for="monthlyFee">Monthly Fee:</label>
+    <input type="number" id="monthlyFee" min="0" required>
+
+    <label for="collectionDays">Collection Days:</label>
+<input type="text" id="collectionDays"
+       placeholder="Sunday, Wednesday" required>
+
+<label for="collectionTime">Collection Time:</label>
+<input type="text" id="collectionTime"
+       placeholder="7:00 AM" required>
+
+<label for="wasteSeparation">Waste Separation:</label>
+<select id="wasteSeparation" required>
+    <option value="">Select</option>
+    <option value="Yes">Yes</option>
+    <option value="No">No</option>
+    <option value="Sometimes">Sometimes</option>
+</select>
+
+    <button type="submit">Submit Report</button>
+
+</form>
+
+        <p>Separate waste into biodegradable and non-biodegradable categories.</p>
+    </section>
+
+    <section id="contact">
+        
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Location: Anamnagar, Kathmandu, Nepal</p>
+    <p>Email: cleananamnagar@gmail.com</p>
+    <p>Phone: 9800000000</p>
+    <p>Together, let's make our community clean and green.</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Clean Anamnagar | Supporting SDG 11</p>
+    <p>Building a Cleaner and Sustainable Community.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
